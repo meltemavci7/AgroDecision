@@ -1,0 +1,71 @@
+/* Sınıflar Streamlit container anahtarlarıyla sınırlandırılır. */
+.st-key-agro-brand h1 {
+  padding: 0;
+  letter-spacing: -.035em;
+}
+
+.st-key-agro-nav label:has(input[type="radio"]) {
+  min-height: 40px;
+  margin: 0;
+  padding: .35rem .55rem;
+  border-radius: .5rem;
+}
+.st-key-agro-nav label:has(input:checked) {
+  background: #2D664B;
+  font-weight: 650;
+  box-shadow: inset 3px 0 #A8C9AD;
+}
+.st-key-agro-nav label:has(input:focus-visible) {
+  outline: 2px solid #F6F7F2;
+  outline-offset: 2px;
+}
+
+.st-key-agro-kpi div[data-testid="stMetric"],
+.st-key-agro-kpi-detail div[data-testid="stMetric"],
+.st-key-agro-kpi-budget div[data-testid="stMetric"],
+.st-key-agro-scenario-summary div[data-testid="stMetric"] {
+  background: #FFFFFF;
+  min-width: 0;
+  box-shadow: 0 1px 3px #24352c0a;
+  font-variant-numeric: tabular-nums;
+}
+.st-key-agro-kpi div[data-testid="stMetricValue"],
+.st-key-agro-kpi-detail div[data-testid="stMetricValue"],
+.st-key-agro-kpi-budget div[data-testid="stMetricValue"] {
+  font-size: clamp(1.25rem, 2.4vw, 2rem);
+}
+.st-key-agro-decision,
+.st-key-agro-chart-nem,
+.st-key-agro-chart-su,
+.st-key-agro-field-filters,
+.st-key-agro-history-filters,
+.st-key-agro-active-settings,
+.st-key-agro-resource-settings,
+.st-key-agro-weight-settings,
+.st-key-agro-scenario-settings,
+.st-key-agro-sensitivity-controls {
+  background: #FFFFFF;
+}
+.st-key-agro-decision {
+  border-left: 4px solid #174D36;
+}
+
+@media (max-width: 760px) {
+  :is(.st-key-agro-kpi, .st-key-agro-kpi-detail, .st-key-agro-kpi-budget,
+      .st-key-agro-scenario-summary) div[data-testid="stHorizontalBlock"] {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  :is(.st-key-agro-kpi, .st-key-agro-kpi-detail, .st-key-agro-kpi-budget,
+      .st-key-agro-scenario-summary) div[data-testid="stColumn"] {
+    width: auto;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 400px) {
+  :is(.st-key-agro-kpi, .st-key-agro-kpi-detail, .st-key-agro-kpi-budget,
+      .st-key-agro-scenario-summary) div[data-testid="stHorizontalBlock"] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

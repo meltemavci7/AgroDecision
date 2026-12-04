@@ -1,0 +1,6 @@
+Tarla adı,Ürün türü,Alan (da),Toprak nemi (%),Hedef nem (%),Sıcaklık (°C),Beklenen yağış (mm),Günlük su ihtiyacı (m³),Son sulamadan geçen gün,Birim sulama maliyeti (TL/m³),Ürün hassasiyeti
+Çınar Tarlası,Mısır,52,24,33,33,0,290,4,2.40,Yüksek
+Dereye Bakan Tarla,Domates,37,28,35,32,1.5,215,3,2.70,Yüksek
+Tepe Tarlası,Buğday,65,31,34,29,3,245,2,1.85,Orta
+Kuzey Parseli,Ayçiçeği,48,22,29,34,0,190,5,2.10,Orta
+Kavak Tarlası,Nohut,42,26,27,30,2,110,1,1.65,Düşük
