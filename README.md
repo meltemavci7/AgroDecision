@@ -8,6 +8,112 @@ AgroDecision is an academic decision support prototype that helps planners prior
 
 The application combines multi-criteria decision analysis, linear programming, weather forecasts, and interactive scenario analysis in a Turkish-language dashboard.
 
+## Application screenshots
+
+Real screenshots of the Turkish-language application running locally with synthetic sample fields. Browser chrome and the desktop taskbar have been cropped out. Three highlights appear below; expand the sections to view the remaining 15 screenshots.
+
+**Overview dashboard**
+
+![Overview dashboard](docs/screenshots/dashboard.webp)
+
+**Water optimization summary**
+
+![Water optimization summary](docs/screenshots/optimization-summary.webp)
+
+**Scenario water balance chart**
+
+![Scenario water balance chart](docs/screenshots/scenario-analysis.webp)
+
+<details>
+<summary>Overview and field management</summary>
+
+**Dashboard charts**
+
+![Dashboard charts](docs/screenshots/dashboard-charts.webp)
+
+**Field management**
+
+![Field management](docs/screenshots/field-management.webp)
+
+**Field editor**
+
+![Field editor](docs/screenshots/field-editor.webp)
+
+</details>
+
+<details>
+<summary>Decision criteria and TOPSIS</summary>
+
+**Decision criteria**
+
+![Decision criteria](docs/screenshots/decision-criteria.webp)
+
+**Normalized criterion weights**
+
+![Normalized criterion weights](docs/screenshots/criteria-weights.webp)
+
+**TOPSIS priority ranking**
+
+![TOPSIS priority ranking](docs/screenshots/topsis-ranking.webp)
+
+**Field ranking table**
+
+![Field ranking table](docs/screenshots/topsis-details.webp)
+
+</details>
+
+<details>
+<summary>Water optimization</summary>
+
+**Field-level water allocation**
+
+![Field-level water allocation](docs/screenshots/water-allocation.webp)
+
+</details>
+
+<details>
+<summary>Scenario analysis</summary>
+
+**Scenario settings**
+
+![Scenario settings](docs/screenshots/scenario-settings.webp)
+
+**Scenario comparison table**
+
+![Scenario comparison table](docs/screenshots/scenario-comparison.webp)
+
+**Scenario allocation by field**
+
+![Scenario allocation by field](docs/screenshots/scenario-field-allocation.webp)
+
+</details>
+
+<details>
+<summary>Sensitivity analysis</summary>
+
+**Sensitivity analysis parameters**
+
+![Sensitivity analysis parameters](docs/screenshots/sensitivity-settings.webp)
+
+**Sensitivity analysis results**
+
+![Sensitivity analysis results](docs/screenshots/sensitivity-analysis.webp)
+
+</details>
+
+<details>
+<summary>Decision history</summary>
+
+**Decision history**
+
+![Decision history](docs/screenshots/decision-history.webp)
+
+**Saved allocation details**
+
+![Saved allocation details](docs/screenshots/history-details.webp)
+
+</details>
+
 ## Key features
 
 - **Field management:** create, edit, filter and delete field records using local SQLite storage.
