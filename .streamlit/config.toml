@@ -1,0 +1,26 @@
+[theme]
+base = "light"
+primaryColor = "#174D36"
+backgroundColor = "#F6F7F2"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#24352C"
+font = "system-ui, 'Segoe UI', sans-serif"
+baseRadius = "0.65rem"
+buttonRadius = "0.5rem"
+borderColor = "#D5E0D6"
+dataframeBorderColor = "#D5E0D6"
+dataframeHeaderBackgroundColor = "#EAF1E9"
+showWidgetBorder = true
+showSidebarBorder = false
+greenColor = "#174D36"
+blueColor = "#3987B8"
+orangeColor = "#D99A42"
+redColor = "#C45B51"
+chartCategoricalColors = ["#174D36", "#3987B8", "#83A98C", "#D99A42", "#C45B51"]
+
+[theme.sidebar]
+backgroundColor = "#174D36"
+secondaryBackgroundColor = "#255D43"
+textColor = "#F6F7F2"
+primaryColor = "#A8C9AD"
+borderColor = "#548267"
